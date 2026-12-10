@@ -1,3 +1,122 @@
+<div align="center">
+  <img src="./assets/header.svg" alt="Alisson Rodrigues Santana - Full Stack Software Engineer" width="100%" />
+</div>
 
-          
-          
+<br />
+
+<div align="center">
+  <a href="mailto:alissonodo@gmail.com">
+    <img src="https://img.shields.io/badge/Email-alissonodo%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
+  </a>
+  <a href="https://github.com/alissondarck">
+    <img src="https://img.shields.io/badge/GitHub-alissondarck-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" />
+  </a>
+  <img src="https://img.shields.io/badge/Inglês-Avançado-0F172A?style=for-the-badge&logo=googletranslate&logoColor=34D399" alt="Inglês Avançado" />
+  <img src="https://img.shields.io/badge/Foco-Transformação_Digital-0F172A?style=for-the-badge&logo=rocket&logoColor=818CF8" alt="Transformação Digital" />
+</div>
+
+---
+
+### 👨‍💻 Sobre Mim
+
+Sou **Alisson Rodrigues Santana**, **Engenheiro de Software Full Stack** e **Especialista em Transformação Digital**, com forte atuação no **ecossistema Java**, **JavaScript/TypeScript** e desenvolvimento mobile multiplataforma com **Flutter**.
+
+Combinando sólida formação acadêmica em Engenharia, Computação e Ciência de Dados com experiência prática nos principais frameworks do mercado, projeto e entrego sistemas corporativos escaláveis, arquiteturas modernas, aplicações web/mobile de alta performance e soluções orientadas a dados que geram valor real para o negócio.
+
+- ☕ **Ecossistema Java:** Arquitetura backend robusta com Spring Boot, Spring Security, JPA/Hibernate, APIs RESTful e microsserviços.
+- ⚡ **Web & Full Stack:** Interfaces modernas e responsivas com JavaScript, TypeScript, React, Next.js, Node.js e Tailwind CSS.
+- 📱 **Mobile Multiplataforma:** Aplicativos fluidos e escaláveis com Flutter e Dart.
+- 🚀 **Transformação Digital & Dados:** Modernização de processos, Business Intelligence, automação e decisões guiadas por Ciência de Dados.
+- 🌐 **Comunicação Internacional:** **Inglês Avançado** para atuação em times globais, documentação e projetos internacionais.
+
+---
+
+### 🎓 Formação Acadêmica
+
+| Nível | Curso | Área de Foco |
+| :--- | :--- | :--- |
+| **Pós-Graduação** | **Engenharia da Computação** | Arquitetura de sistemas, infraestrutura e computação avançada |
+| **Pós-Graduação** | **Ciência de Dados** | Analytics, modelagem de dados, BI e tomada de decisão orientada a dados |
+| **Bacharelado** | **Engenharia de Software** | Arquitetura de software, qualidade, padrões de projeto e ciclo de vida |
+| **Ensino Superior** | **Análise e Desenvolvimento de Sistemas** | Desenvolvimento de sistemas corporativos, bancos de dados e lógica aplicada |
+
+---
+
+### 🛠️ Stack Tecnológica
+
+#### ☕ Java & Ecossistema Backend
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security" />
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate" />
+  <img src="https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
+  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+</p>
+
+#### ⚡ Frontend & Mobile
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=0F172A" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+</p>
+
+#### 📊 Dados, Bancos de Dados & DevOps
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-0F172A?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
+</p>
+
+---
+
+### 🧩 Especialidades & Pilares de Entrega
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🏗️ Arquitetura & Engenharia de Software</strong><br /><br />
+      Desenho de sistemas modulares, APIs escaláveis, Clean Architecture, boas práticas de código, integrações corporativas e alta disponibilidade.
+    </td>
+    <td width="50%" valign="top">
+      <strong>🚀 Transformação Digital & BI</strong><br /><br />
+      Digitalização de operações, dashboards estratégicos, automação de fluxos de trabalho e uso de dados para acelerar eficiência e redução de custos.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>💻 Desenvolvimento Full Stack</strong><br /><br />
+      Domínio de ponta a ponta — do banco de dados e serviços backend em Java/Node.js até interfaces ricas em React/TypeScript e apps Flutter.
+    </td>
+    <td width="50%" valign="top">
+      <strong>🌍 Visão Global & Colaboração</strong><br /><br />
+      Inglês avançado, comunicação clara entre áreas técnicas e executivas, e foco constante em entregas com impacto mensurável.
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📫 Vamos conversar?
+
+Aberto a conexões profissionais, projetos desafiadores, consultoria em **Transformação Digital** e oportunidades em **Engenharia de Software Full Stack**.
+
+- 📧 **E-mail:** [alissonodo@gmail.com](mailto:alissonodo@gmail.com)
+- 💼 **GitHub:** [github.com/alissondarck](https://github.com/alissondarck)
+
+<br />
+
+<div align="center">
+  <img src="./assets/footer.svg" alt="Alisson Rodrigues Santana" width="100%" />
+</div>
