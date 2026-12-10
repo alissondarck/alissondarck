@@ -5,6 +5,9 @@
 <br />
 
 <div align="center">
+  <a href="https://www.linkedin.com/in/alissonodo/">
+    <img src="https://img.shields.io/badge/LinkedIn-alissonodo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="mailto:alissonodo@gmail.com">
     <img src="https://img.shields.io/badge/Email-alissonodo%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
   </a>
@@ -136,6 +139,7 @@ Soluções desenvolvidas e colocadas em produção para clientes e empresas de d
 
 Aberto a conexões profissionais, projetos desafiadores, consultoria em **Transformação Digital** e oportunidades em **Engenharia de Software Full Stack**.
 
+- 🔗 **LinkedIn:** [linkedin.com/in/alissonodo](https://www.linkedin.com/in/alissonodo/)
 - 📧 **E-mail:** [alissonodo@gmail.com](mailto:alissonodo@gmail.com)
 - 💼 **GitHub:** [github.com/alissondarck](https://github.com/alissondarck)
 
