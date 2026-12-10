@@ -17,17 +17,31 @@
 
 ---
 
-### 👨‍💻 Sobre Mim
+### 👨‍💻 Sobre Mim (About)
 
-Sou **Alisson Rodrigues Santana**, **Engenheiro de Software Full Stack** e **Especialista em Transformação Digital**, com forte atuação no **ecossistema Java**, **JavaScript/TypeScript** e desenvolvimento mobile multiplataforma com **Flutter**.
+Sou **Alisson Rodrigues Santana**, **Engenheiro de Software Full Stack** e **Especialista em Transformação Digital**, com sólida experiência no **ecossistema Java**, **JavaScript/TypeScript** e desenvolvimento mobile multiplataforma com **Flutter**.
 
-Combinando sólida formação acadêmica em Engenharia, Computação e Ciência de Dados com experiência prática nos principais frameworks do mercado, projeto e entrego sistemas corporativos escaláveis, arquiteturas modernas, aplicações web/mobile de alta performance e soluções orientadas a dados que geram valor real para o negócio.
+Combinando formação acadêmica robusta em Engenharia, Computação e Ciência de Dados com vivência prática nos principais frameworks do mercado, atuo de ponta a ponta na concepção, arquitetura e entrega de **sistemas corporativos, plataformas de gestão, workflows empresariais e websites de alta performance** — transformando necessidades reais de empresas em produtos digitais escaláveis e orientados a resultados.
 
 - ☕ **Ecossistema Java:** Arquitetura backend robusta com Spring Boot, Spring Security, JPA/Hibernate, APIs RESTful e microsserviços.
 - ⚡ **Web & Full Stack:** Interfaces modernas e responsivas com JavaScript, TypeScript, React, Next.js, Node.js e Tailwind CSS.
 - 📱 **Mobile Multiplataforma:** Aplicativos fluidos e escaláveis com Flutter e Dart.
-- 🚀 **Transformação Digital & Dados:** Modernização de processos, Business Intelligence, automação e decisões guiadas por Ciência de Dados.
+- 🚀 **Transformação Digital & Dados:** Modernização de operações, Business Intelligence, automação de processos e decisões guiadas por Ciência de Dados.
 - 🌐 **Comunicação Internacional:** **Inglês Avançado** para atuação em times globais, documentação e projetos internacionais.
+
+---
+
+### 🚀 Projetos Entregues & Cases
+
+Soluções desenvolvidas e colocadas em produção para clientes e empresas de diferentes segmentos:
+
+| Projeto | Cliente / Segmento | Escopo & Impacto |
+| :--- | :--- | :--- |
+| **Sistema de Gerenciamento Logístico** | **Arates Transportes** | Plataforma completa de gestão operacional e BI logístico: controle de viagens, rotas, frota, custos, retornos e indicadores estratégicos. |
+| **Sistema de Workflow Corporativo** | **Axel Company** | Sistema de gestão e automação de fluxos de trabalho internos, aumentando rastreabilidade, produtividade e controle de processos. |
+| **Website Institucional** | **Arates Transportes** | Site corporativo moderno desenvolvido em React & TypeScript com design sob medida no Figma e foco em presença digital. |
+| **Website Corporativo** | **Green Company** | Desenvolvimento completo do site institucional com foco em performance, identidade visual moderna e experiência do usuário. |
+| **Website Profissional** | **Psicóloga Egna Reis** | Site responsivo e elegante com foco em posicionamento profissional, acessibilidade e conversão de agendamentos. |
 
 ---
 
