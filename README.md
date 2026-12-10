@@ -12,6 +12,7 @@
     <img src="https://img.shields.io/badge/GitHub-alissondarck-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" />
   </a>
   <img src="https://img.shields.io/badge/Inglês-Avançado-0F172A?style=for-the-badge&logo=googletranslate&logoColor=34D399" alt="Inglês Avançado" />
+  <img src="https://img.shields.io/badge/Especialista-Desenvolvimento_com_IA-0F172A?style=for-the-badge&logo=googlegemini&logoColor=C084FC" alt="Desenvolvimento com IA" />
   <img src="https://img.shields.io/badge/Foco-Transformação_Digital-0F172A?style=for-the-badge&logo=rocket&logoColor=818CF8" alt="Transformação Digital" />
 </div>
 
@@ -19,10 +20,11 @@
 
 ### 👨‍💻 Sobre Mim (About)
 
-Sou **Alisson Rodrigues Santana**, **Engenheiro de Software Full Stack** e **Especialista em Transformação Digital**, com sólida experiência no **ecossistema Java**, **JavaScript/TypeScript** e desenvolvimento mobile multiplataforma com **Flutter**.
+Sou **Alisson Rodrigues Santana**, **Engenheiro de Software Full Stack**, **Especialista em Desenvolvimento com IA** e **Especialista em Transformação Digital**, com sólida experiência no **ecossistema Java**, **JavaScript/TypeScript** e desenvolvimento mobile multiplataforma com **Flutter**.
 
-Combinando formação acadêmica robusta em Engenharia, Computação e Ciência de Dados com vivência prática nos principais frameworks do mercado, atuo de ponta a ponta na concepção, arquitetura e entrega de **sistemas corporativos, plataformas de gestão, workflows empresariais e websites de alta performance** — transformando necessidades reais de empresas em produtos digitais escaláveis e orientados a resultados.
+Combinando formação acadêmica robusta em Engenharia, Computação e Ciência de Dados com vivência prática nos principais frameworks e modelos de Inteligência Artificial do mercado (**Google Gemini**, **Claude Opus** e **LLMs**), atuo de ponta a ponta na concepção, arquitetura e entrega de **sistemas corporativos, plataformas de gestão, workflows empresariais e websites de alta performance** — acelerando entregas com engenharia assistida por IA e transformando necessidades reais em produtos digitais escaláveis.
 
+- 🤖 **Desenvolvimento com IA & LLMs:** Especialista em engenharia de software potencializada por IA utilizando **Gemini**, **Claude Opus** e principais **LLMs** — automação inteligente, agentes, integração de APIs generativas e aceleração de arquitetura e código.
 - ☕ **Ecossistema Java:** Arquitetura backend robusta com Spring Boot, Spring Security, JPA/Hibernate, APIs RESTful e microsserviços.
 - ⚡ **Web & Full Stack:** Interfaces modernas e responsivas com JavaScript, TypeScript, React, Next.js, Node.js e Tailwind CSS.
 - 📱 **Mobile Multiplataforma:** Aplicativos fluidos e escaláveis com Flutter e Dart.
@@ -57,6 +59,14 @@ Soluções desenvolvidas e colocadas em produção para clientes e empresas de d
 ---
 
 ### 🛠️ Stack Tecnológica
+
+#### 🤖 Inteligência Artificial & LLMs
+<p>
+  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Claude_Opus-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Opus" />
+  <img src="https://img.shields.io/badge/LLMs_%26_AI_Agents-0F172A?style=for-the-badge&logo=openai&logoColor=38BDF8" alt="LLMs & AI Agents" />
+  <img src="https://img.shields.io/badge/AI--Driven_Development-6366F1?style=for-the-badge&logo=sparkles&logoColor=white" alt="AI-Driven Development" />
+</p>
 
 #### ☕ Java & Ecossistema Backend
 <p>

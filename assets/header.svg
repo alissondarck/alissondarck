@@ -51,20 +51,23 @@
   <rect x="64" y="138" width="260" height="4" rx="2" fill="url(#accentBar)"/>
 
   <!-- Subtitle -->
-  <text x="64" y="174" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500">Software Engineer  •  Java Ecosystem  •  JavaScript / TypeScript  •  Flutter  •  Data Science</text>
+  <text x="64" y="174" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500">Software Engineer  •  Java Ecosystem  •  JS / TS  •  Flutter  •  AI &amp; LLMs  •  Data Science</text>
 
   <!-- Bottom Pills -->
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">
-    <rect x="64" y="198" width="166" height="30" rx="8" fill="#0F172A" stroke="#334155"/>
+    <rect x="64" y="198" width="154" height="30" rx="8" fill="#0F172A" stroke="#334155"/>
     <text x="80" y="217" fill="#38BDF8">☕ Java &amp; Spring</text>
 
-    <rect x="242" y="198" width="174" height="30" rx="8" fill="#0F172A" stroke="#334155"/>
-    <text x="258" y="217" fill="#FBBF24">⚡ JS / TS Full Stack</text>
+    <rect x="230" y="198" width="166" height="30" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="246" y="217" fill="#FBBF24">⚡ JS / TS Full Stack</text>
 
-    <rect x="428" y="198" width="146" height="30" rx="8" fill="#0F172A" stroke="#334155"/>
-    <text x="444" y="217" fill="#60A5FA">📱 Flutter &amp; Dart</text>
+    <rect x="408" y="198" width="142" height="30" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="424" y="217" fill="#60A5FA">📱 Flutter &amp; Dart</text>
 
-    <rect x="586" y="198" width="170" height="30" rx="8" fill="#0F172A" stroke="#334155"/>
-    <text x="602" y="217" fill="#34D399">🌐 English Advanced</text>
+    <rect x="562" y="198" width="194" height="30" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="578" y="217" fill="#C084FC">🤖 Gemini • Opus • LLMs</text>
+
+    <rect x="768" y="198" width="166" height="30" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="784" y="217" fill="#34D399">🌐 English Advanced</text>
   </g>
 </svg>
