@@ -47,6 +47,7 @@ Soluções desenvolvidas e colocadas em produção para clientes e empresas de d
 | :--- | :--- | :--- |
 | **Sistema de Gerenciamento Logístico** | **Arates Transportes** | Plataforma completa de gestão operacional e BI logístico: controle de viagens, rotas, frota, custos, retornos e indicadores estratégicos. |
 | **Sistema de Workflow Corporativo** | **Axel Company** | Sistema de gestão e automação de fluxos de trabalho internos, aumentando rastreabilidade, produtividade e controle de processos. |
+| **Sistema de Gerenciamento Fiscal** | **North Contabilidade** | Sistema corporativo para controle e automação de rotinas fiscais, conformidade tributária e rastreabilidade documental. |
 | **Website Institucional** | **Arates Transportes** | Site corporativo moderno desenvolvido em React & TypeScript com design sob medida no Figma e foco em presença digital. |
 | **Website Corporativo** | **Green Company** | Desenvolvimento completo do site institucional com foco em performance, identidade visual moderna e experiência do usuário. |
 | **Website Profissional** | **Psicóloga Egna Reis** | Site responsivo e elegante com foco em posicionamento profissional, acessibilidade e conversão de agendamentos. |
